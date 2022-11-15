@@ -5,7 +5,8 @@
 <br>
 <br>
 
-[[https://github.com/bioinfokushwaha/Workshop/blob/master/Image/Schedule.jpg]]
+[[https://github.com/bioinfokushwaha/Workshop/blob/master/Image/Final_flyer_SKK.png]]
+
 
 
 ###
