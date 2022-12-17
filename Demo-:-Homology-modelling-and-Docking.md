@@ -46,8 +46,7 @@ f) Evaluated the predicted structure with standard indicator of MolProbity resul
 
 In this exercise, HDOCK server will be used to predict the binding complexes between two molecules.
 
-### 1. Retrieve  the ligand structure
-1. Download the ligand structure file in PDB format from the following link 
+1. Retrieve  the ligand structure: Download the ligand structure file in PDB format from the following link 
 https://drive.google.com/file/d/1CpoeozDJ1r45JBMPzdcAVC7ZBsH0iIxV/view?usp=sharing
 
 2. Go to HDOCK server (http://hdock.phys.hust.edu.cn/)
