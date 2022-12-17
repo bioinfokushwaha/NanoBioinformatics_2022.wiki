@@ -42,7 +42,7 @@ f) Evaluated the predicted structure with standard indicator of MolProbity resul
 [[https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/master/Image/Hfig8.png]]
 
 
-## Task 2: Protein-Ligand docking using HDOCK server
+## Task II: Protein-Ligand docking using HDOCK server
 
 In this exercise, HDOCK server will be used to predict the binding complexes between two molecules.
 
