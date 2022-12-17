@@ -54,3 +54,5 @@ o	Synthesised AgNPs and AgNPs-Caffeine (concentrated bulk)
 10)	Take images and analyse the radius/diameter of the zone of inhibition using ImageJ software.
 
 ```
+<br>
+[[ https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/master/Image/Picture9.jpg ]]
