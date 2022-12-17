@@ -1,1 +1,1 @@
-## International Workshop on NanoBioinformatics - 2022" from 19th - 21st December 2022. 
+## International Workshop on NanoBioinformatics - 2022, NIAB, from 19th - 21st December 2022. 
