@@ -55,4 +55,4 @@ o	Synthesised AgNPs and AgNPs-Caffeine (concentrated bulk)
 
 ```
 <br>
-[[ https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/master/Image/Picture9.jpg ]]
+                     [[ https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/master/Image/Picture9.jpg ]]
